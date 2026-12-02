@@ -25,6 +25,9 @@ button.on{background:#1b7f3b;border-color:#38c26a}
  <button data-m="ro">readonly</button>
  <button data-m="ta">textarea</button>
  <button data-m="ce">contenteditable</button>
+ <button data-m="trick">трюк readonly 60мс</button>
+ <button data-m="delay">фокус через 3с</button>
+ <button data-m="page">как на странице</button>
 </div>
 <div id="host"></div>
 <div id="cnt"></div>
@@ -48,8 +51,8 @@ function build(m){
   if(m==='ta'){fld=document.createElement('textarea');fld.rows=2;fld.id='fld';}
   else if(m==='ce'){fld=document.createElement('div');fld.id='ce';fld.contentEditable='true';}
   else{fld=document.createElement('input');fld.id='fld';fld.type='text';fld.autocomplete='off';
-    if(m==='none')fld.setAttribute('inputmode','none');
-    if(m==='ro')fld.readOnly=true;}
+    if(m==='none'||m==='page')fld.setAttribute('inputmode','none');
+    if(m==='ro'||m==='trick'||m==='page')fld.readOnly=true;}
   host.appendChild(fld);
   ['keydown','keyup','beforeinput','input','compositionstart','compositionupdate','compositionend'].forEach(function(ev){
     fld.addEventListener(ev,function(e){
@@ -78,7 +81,9 @@ function build(m){
   });
   fld.addEventListener('focus',function(){add('ot','FOCUS ('+m+')');upd();});
   fld.addEventListener('blur',function(){add('ot','BLUR');upd();});
-  try{fld.focus();}catch(_){}
+  if(m==='delay'){var f0=fld;setTimeout(function(){try{f0.focus();}catch(_){}},3000);}
+  else{try{fld.focus();}catch(_){}
+    if(m==='trick'||m==='page'){var f1=fld;setTimeout(function(){f1.readOnly=false;add('ot','readonly снят');},60);}}
   upd();
 }
 document.getElementById('modes').addEventListener('click',function(e){
