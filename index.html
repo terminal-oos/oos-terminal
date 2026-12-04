@@ -78,7 +78,7 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#0b0f1
 <body>
 <div id='app' class='s-idle'>
 <div id='top'>
-<div id='taskCode' title='dlugo przytrzymaj = eksport'>2053</div>
+<div id='taskCode' title='dlugo przytrzymaj = eksport'>3443</div>
 <div id='prog'><div id='progNum'><b id='foundCnt'>0</b><i>/</i><span id='totalCnt'>0</span></div>
 <div id='progLbl'>HIT vs ALL</div></div>
 <div id='user'><div id='userName'>-</div><div id='userTerm'>-</div></div>
@@ -104,14 +104,35 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:#0b0f1
 <div id='toast'></div>
 <textarea id='exportText' readonly></textarea>
 <script>
-const DEFAULT_TASK_VERSION = "macro_2026-12-04_0545";
-const DEFAULT_TASK_CODE = "2053";
-const GEN_LOCAL = "2026-12-04T05:45:38";
+const DEFAULT_TASK_VERSION = "macro_2026-12-04_0550";
+const DEFAULT_TASK_CODE = "3443";
+const GEN_LOCAL = "2026-12-04T05:50:44";
 const DATA = [];
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"2076755114",
+nr:"3027769090",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2983157239",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2077086420",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078085688",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -123,32 +144,46 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2079127326",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO066AP00",
-brand:"RESERVED",
-nr:"2078607097",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2078274705",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
 loc:"PTO089AP00",
 brand:"RESERVED",
 nr:"2078275650",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO026AP00",
+brand:"RESERVED",
+nr:"2078531840",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078734184",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"3027711540",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"3027726475",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027759539",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO044AP00",
@@ -158,16 +193,65 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO097AP00",
 brand:"RESERVED",
-nr:"2078718767",
+nr:"4506911990",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2078517000",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078630836",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2079213842",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027775538",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO086AP00",
 brand:"RESERVED",
-nr:"3027711213",
+nr:"2078367300",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2075644390",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027781938",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"CROPP",
+nr:"2078882075",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -179,11 +263,53 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2077990230",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2077217819",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
 nr:"3027810910",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769718",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027776243",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027728466",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2077907237",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO015AP00",
@@ -193,9 +319,51 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2078202718",
+nr:"2076616259",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027728500",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"3027731729",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"2076886890",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027766571",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"2076191006",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2079127326",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -214,6 +382,13 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077628045",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"2077859258",
@@ -221,16 +396,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2078028813",
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2077469283",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO094AP00",
 brand:"RESERVED",
-nr:"2078709910",
+nr:"2077516804",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078878336",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2078165500",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -242,32 +431,32 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO021AP00",
+loc:"PTO081AP00",
 brand:"RESERVED",
-nr:"2078539361",
+nr:"2078680023",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO085AP00",
+loc:"PTO099AP00",
 brand:"RESERVED",
-nr:"2076402657",
+nr:"2077576034",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO023AP00",
 brand:"RESERVED",
-nr:"2077516241",
+nr:"2078172732",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO011AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2078630937",
+nr:"2078013191",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
@@ -293,14 +482,21 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
+nr:"3027794216",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
 nr:"2079214202",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO098AP00",
 brand:"RESERVED",
-nr:"2078385407",
+nr:"2983145524",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -312,6 +508,41 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078607251",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2079020162",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027731351",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078653931",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027774282",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2077966029",
@@ -319,11 +550,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO085AP00",
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"3027769654",
+nr:"3027777355",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027770736",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"3027696794",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
@@ -331,6 +576,13 @@ brand:"RESERVED",
 nr:"2077883199",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027751498",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO088AP00",
@@ -354,6 +606,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"2078746421",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
 nr:"3027778893",
@@ -361,18 +620,60 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO001AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"3027778902",
+nr:"3027769142",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799532",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO024AP00",
-brand:"RESERVED",
-nr:"3027775633",
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078769177",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"2076588372",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078765234",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2075638810",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799758",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"3027729574",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO083AP00",
@@ -384,7 +685,7 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2078611088",
+nr:"3027769551",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -412,35 +713,98 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
+nr:"4506898002",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
 nr:"3027752988",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO022AP00",
 brand:"RESERVED",
-nr:"2077841317",
+nr:"2079167186",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2076755500",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO098AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2078684041",
+nr:"2077368113",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"3027770099",
+nr:"3027770143",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2079002876",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799927",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"2076624047",
+nr:"2077778447",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078843708",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"2079018414",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"3027711826",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777289",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"2076890437",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -452,9 +816,16 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO080AP00",
+loc:"PTO011AP00",
 brand:"RESERVED",
-nr:"3027700747",
+nr:"3027698587",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027776968",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -466,30 +837,37 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2077628887",
+nr:"2078486495",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2078369555",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2077910722",
+nr:"2078781637",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2077852069",
+nr:"2078720275",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO014AP00",
 brand:"RESERVED",
-nr:"2078544994",
+nr:"2077851421",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -501,9 +879,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"3027677188",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO023AP00",
 brand:"RESERVED",
 nr:"2077513159",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2078454724",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -515,11 +907,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2078538736",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2079127858",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2077954539",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO096AP00",
@@ -536,6 +942,20 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2076843093",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078280140",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
 nr:"2076807989",
@@ -543,9 +963,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO082AP00",
 brand:"RESERVED",
-nr:"2077183694",
+nr:"2077625043",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -557,9 +977,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
-brand:"RESERVED",
-nr:"2077344860",
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078202762",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -569,6 +989,13 @@ brand:"RESERVED",
 nr:"2077278338",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077520645",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -599,11 +1026,32 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO082AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2079020047",
+nr:"3027784375",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769880",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"3027726422",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2076405083",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO096AP00",
@@ -621,8 +1069,43 @@ tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
+brand:"CROPP",
+nr:"2069215132",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO026AP00",
 brand:"RESERVED",
-nr:"2078718636",
+nr:"2078059200",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2078865648",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"3027717247",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027769461",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027769617",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -634,6 +1117,27 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"3027712158",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769697",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO026AP00",
+brand:"RESERVED",
+nr:"3027710867",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO095AP00",
 brand:"RESERVED",
 nr:"2078367298",
@@ -641,9 +1145,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO032AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"3027752171",
+nr:"3027802930",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799699",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2079196507",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799222",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -655,6 +1180,13 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078578776",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
 nr:"2078784247",
@@ -662,9 +1194,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO085AP00",
-brand:"RESERVED",
-nr:"2077851801",
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2077991227",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -676,11 +1208,46 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2076495419",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO084AP00",
+brand:"RESERVED",
+nr:"2078162915",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO044AP00",
+brand:"RESERVED",
+nr:"2077503641",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO085AP00",
 brand:"RESERVED",
 nr:"2078213929",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO093AP00",
+brand:"RESERVED",
+nr:"3027718400",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798756",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO066AP00",
@@ -697,30 +1264,58 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO026AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2078394531",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO024AP00",
-brand:"RESERVED",
-nr:"2076624025",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO015AP00",
-brand:"RESERVED",
-nr:"2078493607",
+nr:"2078224055",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027728399",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"4506885015",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO024AP00",
 brand:"RESERVED",
 nr:"2077422281",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"2076597826",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769657",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO093AP00",
+brand:"RESERVED",
+nr:"2982804410",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027752419",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -732,9 +1327,30 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO094AP00",
 brand:"RESERVED",
-nr:"2078545319",
+nr:"2078709330",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078239989",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2078001370",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078537028",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -746,6 +1362,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077217290",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO021AP00",
 brand:"RESERVED",
 nr:"2076756607",
@@ -753,9 +1376,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"2076359207",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
 nr:"2077250848",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO099AP00",
+brand:"RESERVED",
+nr:"2983155408",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -767,32 +1404,53 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2077278354",
+nr:"2076118302",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
-brand:"RESERVED",
-nr:"2062847196",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO012AP00",
-brand:"RESERVED",
-nr:"2063335243",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO024AP00",
-brand:"RESERVED",
-nr:"2078044813",
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027801786",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027728130",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2078883101",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078517102",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078037546",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2079188718",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO081AP00",
@@ -802,9 +1460,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO001AP00",
+loc:"PTO097AP00",
 brand:"RESERVED",
-nr:"2078367275",
+nr:"3027777917",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027687961",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -816,6 +1481,27 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027774497",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078849586",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2075867052",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO026AP00",
 brand:"RESERVED",
 nr:"2078636813",
@@ -823,11 +1509,46 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"2078638639",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027775041",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027773743",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"4506897815",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
 nr:"2078324883",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"4506894760",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -846,7 +1567,28 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO066AP00",
 brand:"RESERVED",
+nr:"4506894383",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2079211920",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
 nr:"2078839221",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2076465370",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -858,11 +1600,32 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027803177",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"2079144751",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO026AP00",
+brand:"RESERVED",
+nr:"2077235155",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2079192436",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO023AP00",
@@ -874,35 +1637,119 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2078421957",
+nr:"2077409677",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO011AP00",
+loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2077995768",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO099AP00",
-brand:"RESERVED",
-nr:"2078709422",
+nr:"2077561758",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2077911148",
+nr:"4506884914",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO082AP00",
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799681",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2078434699",
+nr:"2078338773",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO094AP00",
+brand:"RESERVED",
+nr:"3027714029",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078673915",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"4506878855",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2079228860",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2078904563",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078421957",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2077344661",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO083AP00",
+brand:"RESERVED",
+nr:"2077597300",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2078543311",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078709243",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078708857",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2078544941",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -914,37 +1761,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2078555217",
+nr:"2983159525",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2077474536",
+nr:"2078001490",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
-brand:"RESERVED",
-nr:"2077363203",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2077470788",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2078172766",
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078539063",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -956,9 +1789,37 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO084AP00",
 brand:"RESERVED",
-nr:"2079165771",
+nr:"2075604389",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078352115",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027801339",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078855887",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079080243",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -972,7 +1833,14 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2076688677",
+nr:"2077972837",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027776664",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -991,18 +1859,81 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO089AP00",
+loc:"PTO086AP00",
 brand:"RESERVED",
-nr:"3027711660",
+nr:"3027769428",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027686781",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO094AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2079143256",
+nr:"2078608756",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"3027773985",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2077534344",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077323765",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777286",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"3027710026",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2073374964",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078331298",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769772",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO032AP00",
@@ -1026,6 +1957,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027780029",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO097AP00",
 brand:"RESERVED",
 nr:"3027770836",
@@ -1033,23 +1971,86 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078849526",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2076661938",
+nr:"3027776600",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO081AP00",
+loc:"PTO014AP00",
 brand:"RESERVED",
-nr:"2079196486",
+nr:"3027729641",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027728214",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027773834",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"2079133485",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2079167143",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2078221615",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"3027702230",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2077356889",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO096AP00",
 brand:"RESERVED",
 nr:"2079166497",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2077491896",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1061,16 +2062,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2077364721",
+nr:"2076281944",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2079213875",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"2078150583",
+nr:"3027777077",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1082,6 +2090,20 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027765685",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777530",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO023AP00",
 brand:"RESERVED",
 nr:"2077943700",
@@ -1089,16 +2111,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO032AP00",
+loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2077484091",
+nr:"2077893245",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO088AP00",
+loc:"PTO023AP00",
 brand:"RESERVED",
-nr:"2078781513",
+nr:"2078708954",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078721249",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1117,6 +2146,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2076588486",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO015AP00",
 brand:"RESERVED",
 nr:"2079138075",
@@ -1133,14 +2169,35 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
+nr:"2077573472",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
 nr:"2078465927",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO022AP00",
 brand:"RESERVED",
-nr:"2062847095",
+nr:"2077848459",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2075548161",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2079206364",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1166,6 +2223,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"3027699960",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"3027776342",
@@ -1180,9 +2244,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027778597",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO083AP00",
 brand:"RESERVED",
 nr:"2078581300",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"3027697222",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2078765299",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1194,6 +2279,41 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078727196",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2078048433",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027797699",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2078719390",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078676794",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"4506912639",
@@ -1201,23 +2321,93 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO026AP00",
 brand:"RESERVED",
-nr:"2077502394",
+nr:"3027711617",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2079167597",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027797850",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2077467676",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO083AP00",
+brand:"RESERVED",
+nr:"2078982053",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2078323923",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"3027701470",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
-brand:"RESERVED",
-nr:"3027802564",
+brand:"CROPP",
+nr:"2078573316",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799701",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2079228561",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO084AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2078555170",
+nr:"3027770293",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2078551721",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"3027775624",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1229,16 +2419,79 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO083AP00",
 brand:"RESERVED",
-nr:"3027776650",
+nr:"2079178196",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027770781",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"2079144545",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2074523948",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2078936891",
+nr:"3027726320",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"3027718729",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO083AP00",
+brand:"RESERVED",
+nr:"3027753384",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2079124384",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027798947",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2079175900",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078761144",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1250,6 +2503,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"3027699078",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO066AP00",
 brand:"RESERVED",
 nr:"3027724462",
@@ -1257,9 +2517,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO096AP00",
+loc:"PTO023AP00",
 brand:"RESERVED",
-nr:"2074648234",
+nr:"3027720674",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1271,9 +2531,51 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2077571726",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2077431171",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"3027711313",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO083AP00",
 brand:"RESERVED",
 nr:"4506919174",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2982804374",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"3027776273",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO084AP00",
+brand:"RESERVED",
+nr:"2078918757",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1292,9 +2594,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO022AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2079167195",
+nr:"2077949488",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1313,11 +2615,18 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2077658621",
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078538977",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078555272",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO097AP00",
@@ -1327,9 +2636,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2077712772",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2071025291",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2063335176",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1341,6 +2664,20 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"3027775622",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2074982481",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO085AP00",
 brand:"RESERVED",
 nr:"2079213682",
@@ -1348,18 +2685,67 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO035AP00",
+brand:"CROPP",
+nr:"3027799276",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"CROPP",
+nr:"3027796454",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"3027798220",
+nr:"3027776858",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"3027753016",
+nr:"3027797423",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2077320951",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2078634658",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078306629",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"2078864973",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2078589837",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -1369,11 +2755,46 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2077997370",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO097AP00",
 brand:"RESERVED",
 nr:"2079144111",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"2078804621",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2077956861",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027778187",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027782325",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO085AP00",
@@ -1383,9 +2804,58 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027774244",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078865305",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798504",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027757053",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027770372",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO011AP00",
 brand:"RESERVED",
 nr:"4506884506",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2078233455",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078475954",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -1404,9 +2874,58 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2076887865",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078707224",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2077177573",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2076954609",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"3027701466",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027728446",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"2077644087",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"2077994898",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -1418,23 +2937,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2078211026",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO093AP00",
-brand:"RESERVED",
-nr:"2077597321",
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2079213964",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2078715823",
+nr:"2078716231",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078715890",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1442,27 +2961,6 @@ DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
 nr:"2078746216",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2078625546",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2079134260",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO095AP00",
-brand:"RESERVED",
-nr:"2078680020",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1481,11 +2979,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO014AP00",
 brand:"RESERVED",
-nr:"2074717322",
+nr:"2076031200",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2076554381",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"2077519066",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO044AP00",
@@ -1502,20 +3014,6 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2983155411",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO087AP00",
-brand:"RESERVED",
-nr:"2078232201",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
 loc:"PTO021AP00",
 brand:"RESERVED",
 nr:"2077539307",
@@ -1523,11 +3021,74 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO084AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2078024962",
+nr:"2078441637",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2079141814",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027776346",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027776427",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"3027731720",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"3027673940",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027775941",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2075722110",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027800039",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078931768",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -1537,9 +3098,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"3027700112",
+nr:"2078535680",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078076154",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078623427",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079095565",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -1547,6 +3129,13 @@ DATA.push({
 loc:"PTO097AP00",
 brand:"RESERVED",
 nr:"3027778961",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"3027779189",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1565,6 +3154,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2079175891",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
 nr:"2077756507",
@@ -1572,11 +3168,11 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO096AP00",
+loc:"PTO025AP00",
 brand:"RESERVED",
-nr:"3027770269",
+nr:"3027765673",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO023AP00",
@@ -1586,11 +3182,81 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"3027774835",
+nr:"3027770505",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"3027722118",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2077466860",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078640269",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027768307",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078510200",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078704339",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027728526",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2076932974",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079193180",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"2077345105",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO024AP00",
@@ -1600,9 +3266,37 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799065",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2077972127",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078934636",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO084AP00",
 brand:"RESERVED",
 nr:"3027802349",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO094AP00",
+brand:"RESERVED",
+nr:"2078419724",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1614,13 +3308,6 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO066AP00",
-brand:"RESERVED",
-nr:"2078159032",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
 loc:"PTO044AP00",
 brand:"RESERVED",
 nr:"2078421671",
@@ -1628,25 +3315,39 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2078490463",
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078868649",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO087AP00",
+loc:"PTO099AP00",
 brand:"RESERVED",
-nr:"2079154438",
+nr:"2078720158",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078715782",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077575479",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2078814429",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2077910701",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
@@ -1656,18 +3357,18 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO085AP00",
-brand:"RESERVED",
-nr:"2077567931",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
 nr:"2079167112",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2077190455",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -1684,16 +3385,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2075320935",
+nr:"2075320719",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO097AP00",
 brand:"RESERVED",
-nr:"2077515913",
+nr:"2075320935",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1705,11 +3406,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO032AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2077829764",
+nr:"2078225469",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO045AP00",
+brand:"CROPP",
+nr:"2077712643",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2077914702",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -1726,23 +3441,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
-brand:"RESERVED",
-nr:"2078044735",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
 loc:"PTO082AP00",
 brand:"RESERVED",
-nr:"2079167288",
+nr:"3027716703",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2076380069",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777422",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078544060",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1754,9 +3476,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027770632",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2077623892",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO077AP00",
 brand:"RESERVED",
 nr:"3027730131",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799161",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -1768,9 +3511,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027794350",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2074578984",
+nr:"3027777356",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027776569",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -1782,11 +3539,11 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO081AP00",
+loc:"PTO011AP00",
 brand:"RESERVED",
-nr:"3027769354",
+nr:"3027696464",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO033AP00",
@@ -1803,9 +3560,44 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078883497",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"3027776717",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2079143471",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"4506911348",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"3027773867",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO083AP00",
+brand:"RESERVED",
+nr:"3027751725",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1824,6 +3616,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078809579",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
 nr:"2079214927",
@@ -1831,11 +3630,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO081AP00",
+loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2078655950",
+nr:"2077563996",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2078088162",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078087031",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO084AP00",
@@ -1845,6 +3658,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799351",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2078521040",
@@ -1852,9 +3672,37 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO045AP00",
+brand:"CROPP",
+nr:"2078815711",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078699863",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO021AP00",
 brand:"RESERVED",
 nr:"3027718643",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077141089",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078832756",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1866,18 +3714,32 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO022AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2079167184",
+nr:"2074899418",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2077409652",
+nr:"2078464034",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2077344425",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078667500",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO081AP00",
@@ -1887,60 +3749,95 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO084AP00",
 brand:"RESERVED",
-nr:"2077558691",
+nr:"2078395478",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2078224085",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO024AP00",
-brand:"RESERVED",
-nr:"2076623987",
+nr:"3027728484",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2079190831",
+nr:"2078807440",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027746687",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2077517048",
+nr:"2078309450",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO013AP00",
+loc:"PTO098AP00",
 brand:"RESERVED",
-nr:"2077988129",
+nr:"2078684037",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2078709501",
+nr:"2078078088",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2076888740",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2078716268",
+nr:"2075873850",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2075684010",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777337",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078320486",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2077440284",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO081AP00",
@@ -1950,16 +3847,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2077256197",
+nr:"2077419596",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO022AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2079167091",
+nr:"2077867587",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2076913402",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -1978,6 +3882,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2077403255",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO097AP00",
 brand:"RESERVED",
 nr:"2078466256",
@@ -1992,9 +3903,44 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"2076303258",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"2075713292",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2078136906",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
 nr:"2079217588",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2078600662",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO044AP00",
+brand:"RESERVED",
+nr:"2079167206",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2006,11 +3952,123 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078607206",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027770438",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077293762",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027792714",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027802053",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
 nr:"3027780507",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027727685",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078600169",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2079172427",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027777255",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027769469",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027759162",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"3027723337",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078716990",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2077455334",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027770499",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO026AP00",
+brand:"RESERVED",
+nr:"3027712356",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO033AP00",
@@ -2020,6 +4078,55 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"2078544956",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"3027731511",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027776671",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2078608097",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2079132738",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2075245825",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078849512",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO085AP00",
 brand:"RESERVED",
 nr:"3027769790",
@@ -2027,11 +4134,32 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO026AP00",
 brand:"RESERVED",
-nr:"3027775682",
+nr:"2078279494",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"4506882931",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078787784",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078824869",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO023AP00",
@@ -2041,25 +4169,11 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO089AP00",
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"3027701826",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO084AP00",
-brand:"RESERVED",
-nr:"2078623435",
+nr:"2078623786",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO032AP00",
-brand:"RESERVED",
-nr:"3027771092",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO089AP00",
@@ -2077,8 +4191,36 @@ tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078849528",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769808",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2079137570",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
 brand:"RESERVED",
 nr:"3027774340",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"2077760722",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -2086,6 +4228,20 @@ DATA.push({
 loc:"PTO088AP00",
 brand:"RESERVED",
 nr:"3027697589",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"4506911810",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2077581438",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2104,16 +4260,44 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO080AP00",
 brand:"RESERVED",
-nr:"2077793434",
+nr:"2078193305",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027768986",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799646",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO080AP00",
 brand:"RESERVED",
-nr:"2077120417",
+nr:"2076875978",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"3027765767",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"3027722738",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2125,13 +4309,6 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO022AP00",
-brand:"RESERVED",
-nr:"2079050731",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
 loc:"PTO032AP00",
 brand:"RESERVED",
 nr:"2078739967",
@@ -2139,16 +4316,30 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO013AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"2078211427",
+nr:"2077555635",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO021AP00",
 brand:"RESERVED",
-nr:"2077911126",
+nr:"2078028880",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2077810721",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2077851708",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2174,18 +4365,11 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO025AP00",
 brand:"RESERVED",
-nr:"2076829976",
+nr:"4506911362",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2078538938",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO021AP00",
@@ -2195,30 +4379,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO013AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2078704874",
+nr:"2076260213",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2077213400",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2078031018",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO044AP00",
 brand:"RESERVED",
 nr:"2075203913",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2077344752",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2230,11 +4407,109 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO098AP00",
 brand:"RESERVED",
-nr:"2078266081",
+nr:"2078694809",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027770578",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"3027775405",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078622477",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2078433536",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"2075036834",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799514",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"3027731433",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799043",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078849355",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2076149138",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077757112",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027800761",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2078328633",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078718642",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO023AP00",
@@ -2242,6 +4517,13 @@ brand:"RESERVED",
 nr:"2079142411",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078469184",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -2258,11 +4540,53 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2078562882",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2079206072",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078762058",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"3027773623",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO086AP00",
 brand:"RESERVED",
 nr:"2076725207",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"3027777358",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2076150851",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
@@ -2293,11 +4617,18 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO087AP00",
-brand:"RESERVED",
-nr:"2078521579",
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027800757",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077539952",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO081AP00",
@@ -2307,25 +4638,88 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO098AP00",
 brand:"RESERVED",
-nr:"2078510179",
+nr:"2076338530",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO085AP00",
+loc:"PTO045AP00",
+brand:"CROPP",
+nr:"2078815326",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
 brand:"RESERVED",
-nr:"2077074352",
+nr:"2076507353",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2077608521",
+nr:"2075530276",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2077971796",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2078853818",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079132319",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2078799653",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO093AP00",
+brand:"RESERVED",
+nr:"2079062931",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027769166",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027798548",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2077485735",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO015AP00",
@@ -2333,6 +4727,13 @@ brand:"RESERVED",
 nr:"2076539852",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2076708052",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO032AP00",
@@ -2349,6 +4750,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077526297",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO015AP00",
 brand:"RESERVED",
 nr:"2078216307",
@@ -2356,16 +4764,100 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO088AP00",
-brand:"RESERVED",
-nr:"2078544574",
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027794180",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO082AP00",
 brand:"RESERVED",
-nr:"2078716087",
+nr:"2078493606",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2077971452",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078601886",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027776678",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2077171076",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2079087437",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027780805",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027794608",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078211007",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078709923",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078709175",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2077852279",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077574542",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2384,11 +4876,18 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2077523945",
+nr:"2077795768",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2079167179",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO083AP00",
@@ -2398,6 +4897,20 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2078539082",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2074717301",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO032AP00",
 brand:"RESERVED",
 nr:"2077885044",
@@ -2405,23 +4918,23 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO023AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2076755770",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO014AP00",
-brand:"RESERVED",
-nr:"2077495006",
+nr:"2078322277",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO093AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2075547465",
+nr:"2075523380",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2076180151",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2433,11 +4946,18 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO089AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2077534260",
+nr:"2076483045",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2062847290",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO022AP00",
@@ -2454,6 +4974,76 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027804651",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027801859",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799875",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2078463950",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"4506911483",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078329059",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"3027711165",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2076001257",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"4506885122",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027778801",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO096AP00",
 brand:"RESERVED",
 nr:"2078562695",
@@ -2468,9 +5058,9 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"2079177936",
+nr:"2079078557",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2478,6 +5068,13 @@ DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
 nr:"2078525655",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2076997455",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -2510,6 +5107,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"3027769420",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO081AP00",
 brand:"RESERVED",
 nr:"3027748063",
@@ -2524,46 +5128,151 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO080AP00",
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"2076870935",
+nr:"2077913219",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"4506912067",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2078394389",
+nr:"2077850631",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO089AP00",
-brand:"RESERVED",
-nr:"2077994817",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"2078934833",
+nr:"2075302109",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"3027726024",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"3027726133",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO087AP00",
+brand:"RESERVED",
+nr:"3027710575",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2075544242",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078839480",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077990781",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2076848928",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027729083",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2076776194",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027775377",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"2078062458",
+nr:"2076451528",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2079088705",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"2079157472",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2077666701",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2078996604",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2078781457",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2077103932",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"2078434717",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO015AP00",
@@ -2585,13 +5294,6 @@ brand:"RESERVED",
 nr:"2078468239",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO089AP00",
-brand:"RESERVED",
-nr:"2078648087",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO035AP00",
@@ -2629,11 +5331,11 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO013AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2077568238",
+nr:"2077829826",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO096AP00",
@@ -2645,16 +5347,44 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO012AP00",
 brand:"RESERVED",
+nr:"2062847163",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"HOUSE",
+nr:"2079168081",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2078471688",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
 nr:"2078921427",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2078607252",
+nr:"3027770432",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077942882",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
@@ -2664,9 +5394,9 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO077AP00",
 brand:"RESERVED",
-nr:"2076585033",
+nr:"2077344814",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -2678,6 +5408,41 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2077945095",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2079168879",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2079168835",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027801400",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078717238",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO082AP00",
 brand:"RESERVED",
 nr:"3027730733",
@@ -2685,9 +5450,37 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO095AP00",
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2079126447",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2079205998",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2079204084",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2078783215",
+nr:"3027726533",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2077365491",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2695,13 +5488,6 @@ DATA.push({
 loc:"PTO015AP00",
 brand:"RESERVED",
 nr:"4506896699",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO083AP00",
-brand:"RESERVED",
-nr:"4506907197",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2722,30 +5508,51 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"3027780897",
+nr:"3027777161",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO001AP00",
-brand:"RESERVED",
-nr:"3027773970",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO023AP00",
-brand:"RESERVED",
-nr:"2078363260",
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2079038602",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2078810634",
+nr:"3027711040",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2078628025",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027776969",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"4506895284",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"3027769052",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
@@ -2755,9 +5562,37 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"3027765677",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"3027696983",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO025AP00",
+brand:"RESERVED",
+nr:"2078617348",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO011AP00",
 brand:"RESERVED",
 nr:"4506884547",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2076102812",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -2783,6 +5618,13 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO077AP00",
+brand:"RESERVED",
+nr:"2077694180",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO011AP00",
 brand:"RESERVED",
 nr:"3027698712",
@@ -2804,9 +5646,65 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799930",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"3027775730",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2079127655",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2077424555",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO080AP00",
 brand:"RESERVED",
 nr:"3027699297",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"2078119465",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798066",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077955123",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2077628778",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2818,32 +5716,25 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO012AP00",
 brand:"RESERVED",
-nr:"4506911213",
+nr:"2078918468",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078554774",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO089AP00",
+brand:"RESERVED",
+nr:"2078062886",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO099AP00",
-brand:"RESERVED",
-nr:"2078708957",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2078538695",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO083AP00",
-brand:"RESERVED",
-nr:"2078257191",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO082AP00",
@@ -2853,30 +5744,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO080AP00",
+loc:"PTO097AP00",
 brand:"RESERVED",
-nr:"2078013626",
+nr:"2077362855",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO024AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"2079165866",
+nr:"2077721518",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2079143059",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO097AP00",
 brand:"RESERVED",
 nr:"2079127383",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO022AP00",
-brand:"RESERVED",
-nr:"2079077357",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2888,16 +5779,30 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO084AP00",
 brand:"RESERVED",
-nr:"2983145523",
+nr:"3027802849",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO084AP00",
+loc:"PTO095AP00",
 brand:"RESERVED",
-nr:"3027802849",
+nr:"2078607296",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027797835",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2078251738",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2909,11 +5814,53 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078567234",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2078426386",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"3027696718",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2078789900",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"3027731855",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"3027775221",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027712552",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO097AP00",
@@ -2937,16 +5884,93 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2077509744",
+nr:"2079190604",
 prio:"PRIORYTET 1",
-tsu:"RSORT"
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO044AP00",
 brand:"RESERVED",
 nr:"4506897745",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"CROPP",
+nr:"3027798815",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2075581487",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"3027771084",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027797973",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"3027799174",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO040AP00",
+brand:"RESERVED",
+nr:"2076486680",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027769413",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027778952",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027773477",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798662",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"2078717896",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2965,16 +5989,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO001AP00",
+loc:"PTO011AP00",
 brand:"RESERVED",
-nr:"3027797201",
+nr:"4506884785",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO022AP00",
+loc:"PTO086AP00",
 brand:"RESERVED",
-nr:"2079167213",
+nr:"3027770714",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -2986,11 +6010,18 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO081AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2076666676",
+nr:"3027806253",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027770442",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO001AP00",
@@ -3007,18 +6038,46 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO085AP00",
 brand:"RESERVED",
-nr:"2078709338",
+nr:"2077411183",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO066AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2078716091",
+nr:"3027727419",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2078394610",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2077767854",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799789",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"4506906421",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO011AP00",
@@ -3035,16 +6094,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO015AP00",
+loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2078321022",
+nr:"2079122861",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2079122861",
+loc:"PTO045AP00",
+brand:"HOUSE",
+nr:"2079217115",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3056,23 +6115,23 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO011AP00",
+loc:"PTO025AP00",
 brand:"RESERVED",
-nr:"2077664665",
+nr:"2078039438",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO088AP00",
+brand:"RESERVED",
+nr:"2077516220",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO022AP00",
 brand:"RESERVED",
 nr:"2077658644",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO033AP00",
-brand:"RESERVED",
-nr:"2077631609",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3091,13 +6150,6 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
-brand:"RESERVED",
-nr:"2063335067",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
 loc:"PTO032AP00",
 brand:"RESERVED",
 nr:"2078600062",
@@ -3112,9 +6164,107 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO080AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"4506876312",
+nr:"2076962455",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077394014",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"2078501505",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027797942",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027776314",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078641975",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2079133261",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO095AP00",
+brand:"RESERVED",
+nr:"2079032699",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"RESERVED",
+nr:"3027776475",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2078543939",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027769799",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078668457",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"3027725537",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"3027802227",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO086AP00",
+brand:"RESERVED",
+nr:"3027776887",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3126,11 +6276,18 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO083AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"3027752432",
+nr:"3027775776",
 prio:"PRIORYTET 1",
-tsu:"MDTPUT"
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027796319",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO089AP00",
@@ -3140,18 +6297,67 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2078363140",
+nr:"3027712565",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO087AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"4506885013",
+nr:"2079178333",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO026AP00",
+brand:"RESERVED",
+nr:"3027711314",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027770860",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027799073",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO038AP00",
+brand:"HOUSE",
+nr:"2079181379",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2076150527",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027803595",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"4506896398",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO097AP00",
@@ -3168,46 +6374,137 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO085AP00",
+loc:"PTO021AP00",
 brand:"RESERVED",
-nr:"2078611111",
+nr:"3027718732",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2076961664",
+nr:"2074673400",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078615342",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2078340000",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO086AP00",
 brand:"RESERVED",
-nr:"2077905996",
+nr:"3027776464",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027803051",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"2078286746",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO084AP00",
+brand:"RESERVED",
+nr:"3027804531",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO080AP00",
+brand:"RESERVED",
+nr:"2077074376",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2078398693",
+nr:"2076195172",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079125817",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"2079195841",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO033AP00",
+loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"2982804440",
+nr:"2079000693",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO085AP00",
+loc:"PTO087AP00",
 brand:"RESERVED",
-nr:"2077556319",
+nr:"2078457071",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO082AP00",
+brand:"RESERVED",
+nr:"2078456354",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"2077150118",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"4506884799",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO015AP00",
+brand:"RESERVED",
+nr:"2078421398",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027732753",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO024AP00",
@@ -3217,11 +6514,32 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798058",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO023AP00",
 brand:"RESERVED",
 nr:"3027721079",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2078918768",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO035AP00",
+brand:"CROPP",
+nr:"2078634103",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO099AP00",
@@ -3231,16 +6549,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO088AP00",
+loc:"PTO080AP00",
 brand:"RESERVED",
-nr:"2077850237",
+nr:"2078543499",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO023AP00",
 brand:"RESERVED",
-nr:"2078709008",
+nr:"2078721075",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3273,23 +6591,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO097AP00",
+loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2077948778",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO081AP00",
-brand:"RESERVED",
-nr:"2078054719",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO014AP00",
-brand:"RESERVED",
-nr:"2077940474",
+nr:"2078538947",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3297,13 +6601,6 @@ DATA.push({
 loc:"PTO099AP00",
 brand:"RESERVED",
 nr:"2074572519",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO096AP00",
-brand:"RESERVED",
-nr:"2076487178",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3322,23 +6619,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO099AP00",
+loc:"PTO098AP00",
 brand:"RESERVED",
-nr:"2077631673",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO013AP00",
-brand:"RESERVED",
-nr:"2077631670",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO035AP00",
-brand:"RESERVED",
-nr:"2983155407",
+nr:"2076463763",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3350,9 +6633,9 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO014AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2077754902",
+nr:"2078044728",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -3364,9 +6647,51 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027776547",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO083AP00",
 brand:"RESERVED",
 nr:"2078489854",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO013AP00",
+brand:"RESERVED",
+nr:"2078739999",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO022AP00",
+brand:"RESERVED",
+nr:"2076289151",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO083AP00",
+brand:"RESERVED",
+nr:"3027799287",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"3027774215",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2079133091",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3378,6 +6703,27 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
+loc:"PTO098AP00",
+brand:"RESERVED",
+nr:"2078297449",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO011AP00",
+brand:"RESERVED",
+nr:"2078403183",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2075534735",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO001AP00",
 brand:"RESERVED",
 nr:"2078034513",
@@ -3385,9 +6731,37 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO033AP00",
+brand:"RESERVED",
+nr:"2076539955",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
 loc:"PTO035AP00",
 brand:"RESERVED",
-nr:"2078716958",
+nr:"2078657538",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077655126",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"3027799613",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"HOUSE",
+nr:"3027801396",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -3413,13 +6787,6 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO089AP00",
-brand:"RESERVED",
-nr:"2078606009",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
 loc:"PTO085AP00",
 brand:"RESERVED",
 nr:"2077365048",
@@ -3430,6 +6797,41 @@ DATA.push({
 loc:"PTO085AP00",
 brand:"RESERVED",
 nr:"2078241964",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"3027718163",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO081AP00",
+brand:"RESERVED",
+nr:"2075560838",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"2079133028",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"RESERVED",
+nr:"2078844180",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"3027770456",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3457,7 +6859,7 @@ tsu:"MDTPUT"
 DATA.push({
 loc:"PTO096AP00",
 brand:"RESERVED",
-nr:"3027770967",
+nr:"2078100299",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3476,23 +6878,44 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO094AP00",
+loc:"PTO015AP00",
 brand:"RESERVED",
-nr:"3027717074",
+nr:"3027731238",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO089AP00",
+loc:"PTO081AP00",
 brand:"RESERVED",
-nr:"2078521980",
+nr:"2079213625",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO032AP00",
+brand:"RESERVED",
+nr:"3027770262",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
-loc:"PTO097AP00",
+loc:"PTO001AP00",
 brand:"RESERVED",
-nr:"3027777947",
+nr:"3027765888",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO012AP00",
+brand:"RESERVED",
+nr:"2078532052",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO001AP00",
+brand:"CROPP",
+nr:"3027798739",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
@@ -3511,9 +6934,37 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO012AP00",
+loc:"PTO037AP00",
+brand:"CROPP",
+nr:"2078707319",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO015AP00",
 brand:"RESERVED",
-nr:"2078380683",
+nr:"2079093291",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"3027716722",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO039AP00",
+brand:"CROPP",
+nr:"3027798729",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO014AP00",
+brand:"RESERVED",
+nr:"3027727795",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3532,23 +6983,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO087AP00",
+loc:"PTO015AP00",
 brand:"RESERVED",
-nr:"2078457000",
-prio:"PRIORYTET 1",
-tsu:"RSORT"
-});
-DATA.push({
-loc:"PTO085AP00",
-brand:"RESERVED",
-nr:"2077554157",
+nr:"2078421741",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO021AP00",
+loc:"PTO088AP00",
 brand:"RESERVED",
-nr:"2077987532",
+nr:"2077517051",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3560,9 +7004,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO021AP00",
+loc:"PTO033AP00",
 brand:"RESERVED",
-nr:"2078722130",
+nr:"2078781548",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO093AP00",
+brand:"RESERVED",
+nr:"2078709936",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3574,9 +7025,16 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO035AP00",
+loc:"PTO066AP00",
 brand:"RESERVED",
-nr:"2076962545",
+nr:"2076962555",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO023AP00",
+brand:"RESERVED",
+nr:"2078539012",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
@@ -3595,6 +7053,27 @@ prio:"PRIORYTET 1",
 tsu:"RSORT"
 });
 DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2078555298",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO096AP00",
+brand:"RESERVED",
+nr:"2075067845",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2075067785",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
 loc:"PTO033AP00",
 brand:"RESERVED",
 nr:"2075398470",
@@ -3602,25 +7081,39 @@ prio:"PRIORYTET 1",
 tsu:"MDTPUT"
 });
 DATA.push({
-loc:"PTO022AP00",
+loc:"PTO032AP00",
 brand:"RESERVED",
-nr:"2076755507",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO080AP00",
-brand:"RESERVED",
-nr:"2078964396",
-prio:"PRIORYTET 1",
-tsu:"MDTPUT"
-});
-DATA.push({
-loc:"PTO011AP00",
-brand:"RESERVED",
-nr:"2078373392",
+nr:"2075791253",
 prio:"PRIORYTET 1",
 tsu:"RSORT"
+});
+DATA.push({
+loc:"PTO021AP00",
+brand:"RESERVED",
+nr:"2076756319",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO085AP00",
+brand:"RESERVED",
+nr:"2077183684",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO066AP00",
+brand:"RESERVED",
+nr:"2077436662",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO097AP00",
+brand:"RESERVED",
+nr:"2076889683",
+prio:"PRIORYTET 1",
+tsu:"MDTPUT"
 });
 DATA.push({
 loc:"PTO097AP00",
@@ -3628,6 +7121,13 @@ brand:"RESERVED",
 nr:"2075931462",
 prio:"PRIORYTET 1",
 tsu:"MDTPUT"
+});
+DATA.push({
+loc:"PTO024AP00",
+brand:"RESERVED",
+nr:"2078044851",
+prio:"PRIORYTET 1",
+tsu:"RSORT"
 });
 DATA.push({
 loc:"PTO097AP00",
